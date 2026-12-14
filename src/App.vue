@@ -7,35 +7,35 @@ const skills = [
     icon: "M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 01-2 2v4a2 2 0 012 2h14a2 2 0 012-2v-4a2 2 0 01-2-2m-2-4h.01M17 16h.01",
     color: "group-hover:shadow-purple-500/20 group-hover:border-purple-500/50",
     titleColor: "text-purple-400",
-    items: ["PHP", "Phalcon", "Laravel", "Phalcon API", "Postman"]
+    items: ["PHP", "Phalcon", "Laravel", "API REST", "Postman"]
   },
   {
     category: "Frontend & UI",
     icon: "M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",
     color: "group-hover:shadow-emerald-500/20 group-hover:border-emerald-500/50",
     titleColor: "text-emerald-400",
-    items: ["Vue.js", "React", "JavaScript", "HTML", "CSS", "Bootstrap", "jQuery", "Vite"]
+    items: ["Vue.js", "React", "JavaScript", "HTML5", "CSS3", "Bootstrap", "jQuery", "Vite"]
   },
   {
-    category: "Base de Datos & Tools",
+    category: "Base de Datos",
     icon: "M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4",
     color: "group-hover:shadow-blue-500/20 group-hover:border-blue-500/50",
     titleColor: "text-blue-400",
-    items: ["PostgreSQL", "MySQL", "Navicat", "pgAdmin", "MySQL Workbench"]
+    items: ["PostgreSQL", "MySQL"]
   },
   {
     category: "DevOps & Control de Versiones",
     icon: "M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10",
     color: "group-hover:shadow-orange-500/20 group-hover:border-orange-500/50",
     titleColor: "text-orange-400",
-    items: ["Git", "GitHub", "GitLab", "Bitbucket", "Git CLI", "Linux CLI", "Apache", "Docker"]
+    items: ["Git", "GitHub", "GitLab", "Bitbucket", "Linux", "Apache", "Nginx", "Docker"]
   },
   {
-    category: "Entorno & Productividad",
+    category: "Entorno, Metodologías & Productividad",
     icon: "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z",
     color: "group-hover:shadow-cyan-500/20 group-hover:border-cyan-500/50",
     titleColor: "text-cyan-400",
-    items: ["VS Code", "Notepad++", "Jira", "Trello", "Scrum"]
+    items: ["VS Code", "Notepad++", "Jira", "Trello", "Scrum", "Navicat", "pgAdmin", "MySQL Workbench"]
   },
   {
     category: "Aptitudes Profesionales",
@@ -54,53 +54,60 @@ const skills = [
 
 const getTechColor = (tech) => {
   const map = {
-    //backend
+    // backend & APIs
     'PHP': 'text-violet-400 bg-violet-900/10 border-violet-800/30 hover:bg-violet-900/20',
     'Phalcon': 'text-teal-300 bg-teal-900/10 border-teal-800/30 hover:bg-teal-900/20',
     'Phalcon API': 'text-teal-300 bg-teal-900/10 border-teal-800/30 hover:bg-teal-900/20',
     'Laravel': 'text-red-500 bg-red-900/10 border-red-800/30 hover:bg-red-900/20',
-    'Postman': 'text-orange-500 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
-    
-    //frontend
-    'JavaScript': 'text-yellow-300 bg-yellow-900/10 border-yellow-800/30 hover:bg-yellow-900/20',
+    'API REST': 'text-sky-300 bg-sky-900/10 border-sky-800/30 hover:bg-sky-900/20',
+    'Postman': 'text-orange-400 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
+
+    // frontend & UI
     'Vue.js': 'text-emerald-400 bg-emerald-900/10 border-emerald-800/30 hover:bg-emerald-900/20',
-    'React': 'text-cyan-400 bg-cyan-900/10 border-cyan-800/30 hover:bg-cyan-900/20',
-    'HTML': 'text-orange-500 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
-    'CSS': 'text-sky-400 bg-sky-900/10 border-sky-800/30 hover:bg-sky-900/20',
+    'React': 'text-cyan-300 bg-cyan-900/10 border-cyan-800/30 hover:bg-cyan-900/20',
+    'JavaScript': 'text-yellow-300 bg-yellow-900/10 border-yellow-800/30 hover:bg-yellow-900/20',
+    'HTML5': 'text-orange-400 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
+    'HTML': 'text-orange-400 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
+    'CSS3': 'text-blue-300 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
+    'CSS': 'text-blue-300 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
     'Bootstrap': 'text-purple-400 bg-purple-900/10 border-purple-800/30 hover:bg-purple-900/20',
-    'jQuery': 'text-blue-200 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'Vite': 'text-purple-300 bg-purple-900/10 border-purple-800/30 hover:bg-purple-900/20',
-    
-    //db & tools
+    'jQuery': 'text-indigo-300 bg-indigo-900/10 border-indigo-800/30 hover:bg-indigo-900/20',
+    'Vite': 'text-fuchsia-300 bg-fuchsia-900/10 border-fuchsia-800/30 hover:bg-fuchsia-900/20',
+
+    // databases
     'PostgreSQL': 'text-indigo-300 bg-indigo-900/10 border-indigo-800/30 hover:bg-indigo-900/20',
     'MySQL': 'text-blue-300 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'Navicat': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'pgAdmin': 'text-indigo-400 bg-indigo-900/10 border-indigo-800/30 hover:bg-indigo-900/20',
-    'MySQL Workbench': 'text-blue-300 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
 
-    //devops & infra
+    // devops & version control
     'Git': 'text-orange-400 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
-    'Git CLI': 'text-orange-400 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
     'GitHub': 'text-slate-200 bg-slate-700/30 border-slate-600 hover:bg-slate-700/50',
-    'GitLab': 'text-orange-500 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
-    'Bitbucket': 'text-blue-500 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
+    'GitLab': 'text-rose-400 bg-rose-900/10 border-rose-800/30 hover:bg-rose-900/20',
+    'Bitbucket': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
     'Linux': 'text-amber-300 bg-amber-900/10 border-amber-800/30 hover:bg-amber-900/20',
-    'Linux CLI': 'text-amber-300 bg-amber-900/10 border-amber-800/30 hover:bg-amber-900/20',
     'Apache': 'text-red-300 bg-red-900/10 border-red-800/30 hover:bg-red-900/20',
-    'Docker': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
+    'Nginx': 'text-lime-300 bg-lime-900/10 border-lime-800/30 hover:bg-lime-900/20',
+    'Docker': 'text-cyan-400 bg-cyan-900/10 border-cyan-800/30 hover:bg-cyan-900/20',
 
-    //tools & management
+    // tools, methodologies & productivity
     'VS Code': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
     'Notepad++': 'text-green-300 bg-green-900/10 border-green-800/30 hover:bg-green-900/20',
-    'Jira': 'text-blue-500 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'Trello': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'Scrum': 'text-cyan-300 bg-cyan-900/10 border-cyan-800/30 hover:bg-cyan-900/20',
-    
-    //extras
+    'Jira': 'text-sky-300 bg-sky-900/10 border-sky-800/30 hover:bg-sky-900/20',
+    'Trello': 'text-cyan-300 bg-cyan-900/10 border-cyan-800/30 hover:bg-cyan-900/20',
+    'Scrum': 'text-yellow-300 bg-yellow-900/10 border-yellow-800/30 hover:bg-yellow-900/20',
+    'Navicat': 'text-orange-300 bg-orange-900/10 border-orange-800/30 hover:bg-orange-900/20',
+    'pgAdmin': 'text-violet-300 bg-violet-900/10 border-violet-800/30 hover:bg-violet-900/20',
+    'MySQL Workbench': 'text-teal-300 bg-teal-900/10 border-teal-800/30 hover:bg-teal-900/20',
+
+    // professional skills
+    'Liderazgo Técnico': 'text-amber-300 bg-amber-900/10 border-amber-800/30 hover:bg-amber-900/20',
+    'Comunicación Técnica': 'text-sky-300 bg-sky-900/10 border-sky-800/30 hover:bg-sky-900/20',
+    'Resolución de Problemas': 'text-emerald-300 bg-emerald-900/10 border-emerald-800/30 hover:bg-emerald-900/20',
+    'Autodidacta': 'text-fuchsia-300 bg-fuchsia-900/10 border-fuchsia-800/30 hover:bg-fuchsia-900/20',
+    'Atención al Detalle': 'text-yellow-200 bg-yellow-900/10 border-yellow-800/30 hover:bg-yellow-900/20',
+
+    // project integrations
     'Google Maps API': 'text-green-300 bg-green-900/10 border-green-800/30 hover:bg-green-900/20',
     'PayPal API': 'text-blue-400 bg-blue-900/10 border-blue-800/30 hover:bg-blue-900/20',
-    'Python': 'text-yellow-400 bg-yellow-900/10 border-yellow-800/30 hover:bg-yellow-900/20', 
-    'OpenCV': 'text-green-400 bg-green-900/10 border-green-800/30 hover:bg-green-900/20',
   };
   return map[tech] || 'text-slate-300 bg-slate-800/50 border-slate-700 hover:border-slate-500';
 };
@@ -163,7 +170,7 @@ const recommendations = [
       <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-8 leading-relaxed">
         <strong class="text-white">Desarrollador Web Full Stack</strong>.
         <br class="hidden md:block"/>
-        Transformo lógica de negocio compleja en sistemas web robustos y escalables.
+        Transformo lógica de negocio compleja en sistemas web robustos, seguros y escalables.
       </p>
 
       <div class="flex justify-center mb-10">
@@ -179,7 +186,7 @@ const recommendations = [
         </div>
         <div class="flex items-center gap-2">
           <div class="w-2 h-2 rounded-full bg-purple-500"></div>
-          <span class="text-white font-bold">15+</span> Proyectos
+          <span class="text-white font-bold">15+</span> Sistemas en producción
         </div>
         <div class="flex items-center gap-2">
           <div class="w-2 h-2 rounded-full bg-green-500"></div>
@@ -189,33 +196,39 @@ const recommendations = [
     </header>
 
     <main class="relative max-w-7xl mx-auto px-6 pb-24 z-10 flex-grow">
-      
+
       <section class="mb-32">
         <div class="flex items-end gap-4 mb-10">
-          <h2 class="text-3xl md:text-4xl font-bold text-white">Stack Tecnológico</h2>
+          <h2 class="text-3xl md:text-4xl font-bold text-white">Perfil profesional</h2>
           <div class="h-px bg-slate-800 flex-grow mb-2"></div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <article v-for="(group, index) in skills" :key="index" 
-            :class="['group bg-slate-900/40 backdrop-blur-sm rounded-2xl border border-slate-800 p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl', group.color]">
-            
-            <div class="flex items-center gap-3 mb-6">
-              <div :class="['p-3 rounded-lg bg-slate-800/80 border border-slate-700', group.titleColor]">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" :d="group.icon" />
-                </svg>
-              </div>
-              <h3 class="text-xl font-bold text-slate-100">{{ group.category }}</h3>
+        <div class="group w-full bg-card-bg rounded-xl border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 overflow-hidden flex flex-col">
+          <div class="flex items-center gap-2 px-4 py-3 border-b border-slate-800/50 bg-slate-900/50">
+            <div class="flex gap-1.5">
+              <div class="w-2.5 h-2.5 rounded-full bg-red-500/20 group-hover:bg-red-500 transition-colors"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/20 group-hover:bg-yellow-500 transition-colors"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-green-500/20 group-hover:bg-green-500 transition-colors"></div>
             </div>
-
-            <div class="flex flex-wrap gap-2">
-              <span v-for="skill in group.items" :key="skill" 
-                    :class="['px-3 py-1.5 rounded-md text-xs font-mono border transition-all duration-300', getTechColor(skill)]">
-                {{ skill }}
-              </span>
+            <div class="ml-auto text-[10px] font-mono text-slate-500 uppercase tracking-wider">
+              CV
             </div>
-          </article>
+          </div>
+          <div class="p-6 md:p-8 flex-grow">
+            <p class="text-slate-300 leading-relaxed mb-6">
+              Soy un Desarrollador Web Full Stack, egresado de la Licenciatura en Ciencias de la Computación (UADY) con más de 5 años de experiencia diseñando, construyendo y optimizando sistemas empresariales y plataformas gubernamentales de alta demanda.
+              Mi especialidad es el desarrollo Backend y arquitectura de bases de datos relacionales (PHP, Laravel, Phalcon, PostgreSQL y MySQL), creando APIs REST, motores de procesamiento masivo y lógica de negocio crítica.
+              En el frontend desarrollo interfaces limpias y reactivas con Vue.js, React y JavaScript, desplegando entornos reproducibles con Docker y Linux.
+              Me caracterizo por traducir reglas operativas complejas en software mantenible, seguro y auditado, colaborando directamente con líderes de proyecto y equipos multidisciplinarios.
+            </p>
+          </div>
+          <a :href="`${baseUrl}documents/CV.pdf`" target="_blank" rel="noopener noreferrer"
+             class="w-full py-3 px-6 border-t border-slate-800/50 bg-slate-900/30 hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary transition-colors flex items-center justify-between group/link cursor-pointer">
+            <span class="text-sm font-bold text-slate-300 group-hover/link:text-primary transition-colors">Ver CV completo</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-500 group-hover/link:text-primary group-hover/link:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
         </div>
       </section>
 
@@ -278,36 +291,30 @@ const recommendations = [
 
       <section class="mb-32">
         <div class="flex items-end gap-4 mb-10">
-          <h2 class="text-3xl md:text-4xl font-bold text-white">Perfil profesional</h2>
+          <h2 class="text-3xl md:text-4xl font-bold text-white">Stack Tecnológico</h2>
           <div class="h-px bg-slate-800 flex-grow mb-2"></div>
         </div>
 
-        <div class="group w-full bg-card-bg rounded-xl border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 overflow-hidden flex flex-col">
-          <div class="flex items-center gap-2 px-4 py-3 border-b border-slate-800/50 bg-slate-900/50">
-            <div class="flex gap-1.5">
-              <div class="w-2.5 h-2.5 rounded-full bg-red-500/20 group-hover:bg-red-500 transition-colors"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/20 group-hover:bg-yellow-500 transition-colors"></div>
-              <div class="w-2.5 h-2.5 rounded-full bg-green-500/20 group-hover:bg-green-500 transition-colors"></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article v-for="(group, index) in skills" :key="index" 
+            :class="['group bg-slate-900/40 backdrop-blur-sm rounded-2xl border border-slate-800 p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl', group.color]">
+            
+            <div class="flex items-center gap-3 mb-6">
+              <div :class="['p-3 rounded-lg bg-slate-800/80 border border-slate-700', group.titleColor]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" :d="group.icon" />
+                </svg>
+              </div>
+              <h3 class="text-xl font-bold text-slate-100">{{ group.category }}</h3>
             </div>
-            <div class="ml-auto text-[10px] font-mono text-slate-500 uppercase tracking-wider">
-              CV
+
+            <div class="flex flex-wrap gap-2">
+              <span v-for="skill in group.items" :key="skill" 
+                    :class="['px-3 py-1.5 rounded-md text-xs font-mono border transition-all duration-300', getTechColor(skill)]">
+                {{ skill }}
+              </span>
             </div>
-          </div>
-          <div class="p-6 md:p-8 flex-grow">
-            <p class="text-slate-300 leading-relaxed mb-6">
-              Desarrollador Web Full Stack con más de 5 años de experiencia en la construcción y mantenimiento de sistemas empresariales, plataformas institucionales y soluciones de gestión. Mi experiencia se concentra en el desarrollo backend con PHP, Phalcon y Laravel, integrando APIs, bases de datos relacionales y arquitecturas web escalables.
-            </p>
-            <p class="text-slate-400 leading-relaxed">
-              También trabajo con Vue.js, React, JavaScript y herramientas de despliegue y control de versiones. Me enfoco en resolver problemas complejos, mejorar sistemas existentes y convertir necesidades de negocio en soluciones mantenibles.
-            </p>
-          </div>
-          <a :href="`${baseUrl}documents/CV.pdf`" target="_blank" rel="noopener noreferrer"
-             class="w-full py-3 px-6 border-t border-slate-800/50 bg-slate-900/30 hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary transition-colors flex items-center justify-between group/link cursor-pointer">
-            <span class="text-sm font-bold text-slate-300 group-hover/link:text-primary transition-colors">Ver CV completo</span>
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-500 group-hover/link:text-primary group-hover/link:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-            </svg>
-          </a>
+          </article>
         </div>
       </section>
 
@@ -317,7 +324,8 @@ const recommendations = [
           <div class="h-px bg-slate-800 flex-grow mb-2"></div>
         </div>
 
-        <article class="group w-full bg-card-bg rounded-xl border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 overflow-hidden flex flex-col">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+        <article class="group bg-card-bg rounded-xl border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 overflow-hidden flex flex-col">
           <div class="flex items-center gap-2 px-4 py-3 border-b border-slate-800/50 bg-slate-900/50">
             <div class="flex gap-1.5">
               <div class="w-2.5 h-2.5 rounded-full bg-red-500/20 group-hover:bg-red-500 transition-colors"></div>
@@ -332,16 +340,7 @@ const recommendations = [
             <p class="text-xs text-primary font-mono uppercase tracking-wider mb-2">Estudios universitarios</p>
             <h3 class="text-xl font-bold text-white mb-2">Licenciatura en Ciencias de la Computación</h3>
             <p class="text-slate-300 mb-2">Universidad Autónoma de Yucatán (UADY)</p>
-            <p class="text-slate-400 mb-3">Facultad de Matemáticas · Formación universitaria en curso</p>
-            <div class="space-y-2" role="progressbar" aria-label="Avance académico" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100">
-              <div class="flex items-center justify-between text-xs font-mono text-slate-500">
-                <span>Avance académico</span>
-                <span>97%</span>
-              </div>
-              <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
-                <div class="h-full w-[97%] rounded-full bg-primary"></div>
-              </div>
-            </div>
+            <p class="text-slate-400 mb-3">Facultad de Matemáticas · Egresado · Titulación en proceso</p>
           </div>
           <a :href="`${baseUrl}documents/constancia_estudios.pdf`" target="_blank" rel="noopener noreferrer"
              class="w-full py-3 px-6 border-t border-slate-800/50 bg-slate-900/30 hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary transition-colors flex items-center justify-between group/link cursor-pointer">
@@ -351,6 +350,32 @@ const recommendations = [
             </svg>
           </a>
         </article>
+        <article class="group bg-card-bg rounded-xl border border-slate-800 hover:border-slate-600 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 overflow-hidden flex flex-col">
+          <div class="flex items-center gap-2 px-4 py-3 border-b border-slate-800/50 bg-slate-900/50">
+            <div class="flex gap-1.5">
+              <div class="w-2.5 h-2.5 rounded-full bg-red-500/20 group-hover:bg-red-500 transition-colors"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/20 group-hover:bg-yellow-500 transition-colors"></div>
+              <div class="w-2.5 h-2.5 rounded-full bg-green-500/20 group-hover:bg-green-500 transition-colors"></div>
+            </div>
+            <div class="ml-auto text-[10px] font-mono text-slate-500 uppercase tracking-wider">
+              Constancia de estudios
+            </div>
+          </div>
+          <div class="p-6 md:p-8 flex-grow">
+            <p class="text-xs text-primary font-mono uppercase tracking-wider mb-2">Acreditación de idioma</p>
+            <h3 class="text-xl font-bold text-white mb-2">Inglés — Nivel B1 (MCER)</h3>
+            <p class="text-slate-300 mb-2">Universidad Autónoma de Yucatán (UADY)</p>
+            <p class="text-slate-400 mb-3">Centro Institucional de Lenguas (CIL)</p>
+          </div>
+          <a :href="`${baseUrl}documents/constancia_ingles.pdf`" target="_blank" rel="noopener noreferrer"
+             class="w-full py-3 px-6 border-t border-slate-800/50 bg-slate-900/30 hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary transition-colors flex items-center justify-between group/link cursor-pointer">
+            <span class="text-sm font-bold text-slate-300 group-hover/link:text-primary transition-colors">Ver constancia</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-500 group-hover/link:text-primary group-hover/link:translate-x-1 transition-all" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </article>
+        </div>
       </section>
 
       <section class="mb-32">
@@ -404,7 +429,7 @@ const recommendations = [
       <div class="max-w-6xl mx-auto px-6 py-16 text-center">
         <h2 class="text-3xl font-bold text-white mb-6">¿Trabajamos juntos?</h2>
         <p class="text-slate-400 mb-10 max-w-xl mx-auto">
-          Estoy disponible para unirme a tu equipo y aportar valor inmediato con mi experiencia Full Stack.
+          Disponible para integrarme a equipos de desarrollo o liderar la arquitectura de tu próximo sistema web.
         </p>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12 max-w-4xl mx-auto">
